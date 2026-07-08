@@ -64,7 +64,7 @@ Add to your project's `.mcp.json` (or user-level MCP config)
 {
   "mcpServers": {
     "sair": {
-      "command": "python",s
+      "command": "python",
       "args": ["-m", "sair_mcp"],
       "env": {
         "SAIR_API_KEY": "sair_a1b2c3d4_zR9..."
