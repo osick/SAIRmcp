@@ -42,10 +42,6 @@ Set these environment variables before starting the server:
 | `SAIR_API_KEY` | Yes | - | Your personal SAIR API key. The server refuses to start without it. |
 | `SAIR_BASE_URL` | No | `https://api.sair.foundation/api/public/v1` | Override for testing against a different environment. |
 
-```bash
-export SAIR_API_KEY="sair_a1b2c3d4_zR9..."
-```
-
 ## Running it standalone
 
 ```bash
@@ -225,8 +221,6 @@ pytest --cov=sair_mcp --cov-report=term-missing
 All tests run against a mocked HTTP layer (`respx`) -- no test requires or
 uses a real `SAIR_API_KEY` or makes a real network call.
 
-## Design documents
+## License
 
-- Spec: `docs/superpowers/specs/2026-07-08-sair-mcp-server-design.md`
-- Plan: `docs/superpowers/plans/2026-07-08-sair-mcp-server.md`
-- ADR: `docs/architecture/ADR_001-sair-mcp-server.md`
+MIT -- see [LICENSE](./LICENSE).
